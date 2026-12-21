@@ -1,0 +1,8 @@
+{
+  "version": "2.6.0",
+  "file": "update/multichat-2.6.0.js",
+  "sha256": "e877cf340e63571734ad0732e9731c4403da79f9057a652cec4976730b28adfb",
+  "size": 247314,
+  "notes": "Донаты DonationAlerts и Streamlabs, цель сбора и журнал донатов на экране, чтение чата голосом в наушники, новые подписчики и фолловеры. Программа теперь обновляется сама.",
+  "sig": "U+o+/FZPEmtTD/ihecRkEzTAWdbbmkyRu6BfvKTM00CT9GLx1XP0cmtMdxmj0w0f5GbJ8pkSH6GD9TfMugskDw=="
+}
